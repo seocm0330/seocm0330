@@ -34,7 +34,7 @@
 | **Power Electronics** | Vienna Rectifier · T-Type · PSFB |
 | **Embedded Firmware** | TI C2000 · C28x · C66x |
 | **Power Conversion Control** | Voltage & Current Control · PWM |
-| **Industrial Communication** | Modbus RTU · RS-485 |
+| **Industrial Communication** | Modbus RTU · RS-485 · CAN |
 | **FPGA & SoC** | Cyclone FPGA · Zynq |
 
 ---
